@@ -1,0 +1,5 @@
+{
+  "name": "BusinessWise Plans",
+  "description": "A lead generation dashboard integrating with n8n webhooks to discover and manage business prospects.",
+  "requestFramePermissions": []
+}
